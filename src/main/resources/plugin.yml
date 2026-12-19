@@ -1,0 +1,23 @@
+name: LobiPlugin
+version: '${project.version}'
+main: me.lobi.LobiPlugin
+api-version: '1.21'
+description: Lobi dünyası, register/login ve scoreboard
+
+commands:
+  register:
+    description: Kayıt ol
+    usage: /register <şifre> <şifre tekrar>
+    aliases: [reg]
+  login:
+    description: Giriş yap
+    usage: /login <şifre>
+    aliases: [l]
+  lobi:
+    description: Yönetim komutu
+    usage: /lobi reload
+    permission: lobi.admin
+
+permissions:
+  lobi.admin:
+    default: op

@@ -1,0 +1,27 @@
+# Lobi dünyasının adı
+world: lobi
+
+# Oyuncunun doğacağı yer
+spawn:
+  x: 371.452
+  y: -10.0
+  z: 103.567
+  yaw: 0.0
+  pitch: 0.0
+
+auth:
+  login-timeout-seconds: 60
+  min-password-length: 4
+
+scoreboard:
+  title: "&6&lLOBİ"
+  update-ticks: 20
+  lines:
+    - "&7&m-------------------"
+    - "&fOyuncu: &e%player%"
+    - " "
+    - "&fLobide: &a%online%"
+    - "&fSunucuda: &a%total%"
+    - "&fPing: &b%ping%ms"
+    - "  "
+    - "&eplay.sunucuadi.com"
